@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Babelize Test Site</title>
+  <meta name="description" content="Learn more about Babelize and how it works" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6; color: #1a1a1a; background: #fafafa;
+      min-height: 100vh; display: flex; flex-direction: column;
+    }
+    header { border-bottom: 1px solid #e5e5e5; background: white; }
+    nav {
+      max-width: 900px; margin: 0 auto; padding: 1rem;
+      display: flex; align-items: center; gap: 1.5rem;
+    }
+    nav .brand { font-weight: 700; font-size: 1.25rem; text-decoration: none; color: inherit; }
+    nav a:not(.brand) { font-size: 0.875rem; color: #525252; text-decoration: none; }
+    nav a:not(.brand):hover { color: #1a1a1a; }
+    main { flex: 1; max-width: 700px; margin: 0 auto; padding: 4rem 1rem; }
+    footer {
+      border-top: 1px solid #e5e5e5; padding: 1.5rem;
+      text-align: center; font-size: 0.875rem; color: #737373;
+    }
+    h1 { font-size: 2.25rem; font-weight: 700; margin-bottom: 2rem; }
+    h2 { font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; }
+    p { margin-bottom: 1rem; color: #525252; }
+    section { margin-bottom: 3rem; }
+    ol, ul { padding-left: 1.5rem; color: #525252; }
+    li { margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/" class="brand">Babelize</a>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>About Babelize</h1>
+
+    <section>
+      <h2>Our Mission</h2>
+      <p>
+        Babelize aims to break down language barriers in software development. We believe every user deserves to experience applications in their native language, and we make it easy for developers to deliver that experience.
+      </p>
+      <p>
+        Our platform integrates seamlessly with your development workflow, automatically detecting strings, translating them with AI, and generating the necessary locale files — all without leaving your codebase.
+      </p>
+    </section>
+
+    <section>
+      <h2>How It Works</h2>
+      <ol>
+        <li>Connect your repository to Babelize</li>
+        <li>Select your source and target languages</li>
+        <li>Run a translation session — AI translates your strings</li>
+        <li>Review translations and make adjustments</li>
+        <li>Merge the generated locale files into your project</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Supported Frameworks</h2>
+      <ul>
+        <li>Next.js (App Router &amp; Pages Router)</li>
+        <li>React</li>
+        <li>Vue</li>
+        <li>Static HTML</li>
+        <li>Express</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Babelize Test Site. All rights reserved.
+  </footer>
+</body>
+</html>
